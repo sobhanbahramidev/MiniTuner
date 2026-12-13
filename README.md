@@ -1,4 +1,4 @@
-# 🎸 MiniTuner
+# MiniTuner
 
 A guitar tuner app built with Flutter. It tunes your guitar quickly and with high accuracy.
 
